@@ -1,0 +1,26 @@
+Start
+    Var set1 = [3,1,7,9] , set2 = [2,4,1,9,3] , disc = [] : int
+	i , sum = 0;
+
+    begin
+
+  	for i from 0 to 3 do
+	    if set1[i] not in set2 then
+		disc[i] = set1[i]
+	    enf if
+	 end for
+
+	for i from 0 to 4 do
+	    if set2[i] not in set1 then
+		disc[i] = set2[i]
+	    enf if
+	 end for
+
+	for i from 0 to disc.length do 
+	    sum += disc[i];
+	end for
+
+	write('the sum is : ', sum);
+
+End
+		
